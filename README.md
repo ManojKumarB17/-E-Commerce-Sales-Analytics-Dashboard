@@ -144,4 +144,3 @@ The project transforms raw e-commerce data into meaningful business insights and
 - SQL Analysis
 - Data Visualization
 - Dashboard Development
-- 
