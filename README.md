@@ -9,6 +9,7 @@ The objective of this project is to analyze e-commerce sales data using MySQL an
 The dashboard provides an interactive way to monitor business performance, track key sales metrics, and generate meaningful business insights.
 
 ## 📁 Dataset Used
+<a  href="https://github.com/ManojKumarB17/-E-Commerce-Sales-Analytics-Dashboard/blob/main/Ecommerce_Analytics_RAW_Dirty_Dataset.xlsx">dataset</a>
 
 The project uses an e-commerce dataset containing multiple tables:
 
@@ -35,6 +36,7 @@ The dashboard contains the following key performance indicators:
 These KPIs help monitor overall sales performance and business growth.
 
 ## 📊 Dashboard Visualizations
+<a href ="https://github.com/ManojKumarB17/-E-Commerce-Sales-Analytics-Dashboard/blob/main/Screenshot%202026-12-02%20115636.png">view dashboard</a>
 
 ### 1. Monthly Sales Trend
 **Chart Type:** Line Chart
