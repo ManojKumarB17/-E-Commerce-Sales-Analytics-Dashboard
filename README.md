@@ -97,6 +97,8 @@ Provides a detailed comparison of sales performance across different sales chann
 
 The dashboard helps analyze business performance through different product categories, sales channels, and payment methods.
 
+<img width="1247" height="705" alt="Screenshot 2026-09-01 102933" src="https://github.com/ManojKumarB17/-E-Commerce-Sales-Analytics-Dashboard/blob/main/Screenshot%202026-12-02%20115636.png" />
+
 ## 🎛️ Interactive Filters
 
 The dashboard contains interactive slicers for:
